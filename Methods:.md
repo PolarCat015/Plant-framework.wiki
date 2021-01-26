@@ -9,7 +9,14 @@ _Methods are not case sensitive._
 
 ### Parameters:
 
-![](https://imgur.com/a/pupiiEZ)
+
+
+
+![](https://ibb.co/Pz2mbcH)
+
+
+
+
 
 ```lua
 PlantFrameWork.Selectionbox("FadeIn", 3.5)
