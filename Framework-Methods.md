@@ -8,13 +8,38 @@ _Methods are not case sensitive._
 
 ∎ Fade (In-Out)   < string >,< float >
 
-### Selection box methods
+[Param1: Fade the selection box in or out] 
+
+[Param2: How long the animation will take]
+
+## Selection box methods
 
 ```lua
-PlantFrameWork.Selectionbox("FadeIn", 3.5)
+PlantFramework.Selectionbox("FadeIn", 3.5)
 
 PlantFramework.SelectionBox("FadeOut", 3.5)
 ```
 
-## PromptButton:
+### PromptButton:
 
+Properties:
+
+∎ Fade (In-Out)   < string >,< float >
+
+## Promptbutton Methods:
+
+```lua
+PlantFramework.PromptButton("E",2)
+```
+
+## Promptbuttom Events:
+
+* Finished Event.
+
+```lua
+function FinishedEvent()
+
+end
+
+PlantFramework.PromptButton.FinishedPress:Connect(FinishedEvent)
+```
