@@ -2,7 +2,7 @@
 
 ## SelectionBox:
 
-_Methods are not case sensitive._
+_Methods are not case sensitive <strings>._
 
 ### Parameters:
 
@@ -32,7 +32,7 @@ Properties:
 PlantFramework.PromptButton("E",2)
 ```
 
-## Promptbuttom Events:
+## Prompt button Events:
 
 * Finished Event.
 
@@ -48,7 +48,7 @@ PlantFramework.PromptButton.FinishedPress:Connect(FinishedEvent)
 
 ## Parameters
 
-∎ Start < string > < float >
+∎ Start/Stop < string > < float >
 
 [param1: function (start or stop)] [param2: effect duration]
 
@@ -58,3 +58,14 @@ PlantFramework.WaterEffects("stop",3)
 ```
 
 ### Camera methods
+
+## Parameters
+
+∎ NewPosition/PlayerCamera < string >
+
+[param1: Set the camera set to either a new position or the player camera]
+
+```Lua
+PlantFramework.Camera("NewPosition")
+PlantFramework.Camera("PlayerCamera")
+```
