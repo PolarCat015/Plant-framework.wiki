@@ -15,7 +15,7 @@ _Methods are not case sensitive <strings>._
 ### Selection box methods
 
 ```Lua
-PlantFramework.Selectionbox("FadeIn", 3.5)
+PlantFramework.SelectionBox("FadeIn", 3.5)
 
 PlantFramework.SelectionBox("FadeOut", 3.5)
 ```
