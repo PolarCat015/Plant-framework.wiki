@@ -6,7 +6,7 @@ _Methods are not case sensitive._
 
 ### Parameters:
 
-∎ Fade (In-Out)   ►string◄, ►float◄
+∎ Fade (In-Out)   < string >,< float >
 
 ### Selection box methods
 
