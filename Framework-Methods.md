@@ -1,10 +1,10 @@
-# Methods:
+# Framework Methods:
 
 ## SelectionBox:
 
 _Methods are not case sensitive <strings>._
 
-### Parameters:
+### Parameters
 
 ∎ Fade (In-Out)   < string >,< float >
 
@@ -12,7 +12,7 @@ _Methods are not case sensitive <strings>._
 
 [Param2: How long the animation will take]
 
-## Selection box methods
+### Selection box methods
 
 ```Lua
 PlantFramework.Selectionbox("FadeIn", 3.5)
@@ -20,19 +20,20 @@ PlantFramework.Selectionbox("FadeIn", 3.5)
 PlantFramework.SelectionBox("FadeOut", 3.5)
 ```
 
-### PromptButton:
+## Promptbutton:
+### Parameters
 
-Properties:
+∎ Prompt button < string >, < float >
 
-∎ Fade (In-Out)   < string >,< float >
+[param1: The key that needs to be pressed] [param2: How long it should take to finish holding the button in seconds]
 
-## Promptbutton Methods:
+### Promptbutton Methods:
 
 ```lua
 PlantFramework.PromptButton("E",2)
 ```
 
-## Prompt button Events:
+### Prompt button Events:
 
 * Finished Event.
 
@@ -44,9 +45,9 @@ end
 PlantFramework.PromptButton.FinishedPress:Connect(FinishedEvent)
 ```
 
-### Water Effects:
+## Water Effects:
 
-## Parameters
+### Parameters
 
 ∎ Start/Stop < string > < float >
 
@@ -57,9 +58,9 @@ PlantFramework.WaterEffects("start", 3)
 PlantFramework.WaterEffects("stop",3)
 ```
 
-### Camera methods
+## Camera methods
 
-## Parameters
+### Parameters
 
 ∎ NewPosition/PlayerCamera < string >
 
