@@ -14,7 +14,7 @@ _Methods are not case sensitive._
 
 ## Selection box methods
 
-```lua
+```Lua
 PlantFramework.Selectionbox("FadeIn", 3.5)
 
 PlantFramework.SelectionBox("FadeOut", 3.5)
@@ -43,3 +43,18 @@ end
 
 PlantFramework.PromptButton.FinishedPress:Connect(FinishedEvent)
 ```
+
+### Water Effects:
+
+## Parameters
+
+∎ Start < string > < float >
+
+[param1: function (start or stop)] [param2: effect duration]
+
+```Lua
+PlantFramework.WaterEffects("start", 3)
+PlantFramework.WaterEffects("stop",3)
+```
+
+### Camera methods
