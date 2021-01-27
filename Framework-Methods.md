@@ -10,7 +10,7 @@ _Methods are not case sensitive <strings>._
 
 [Param1: Fade the selection box in or out] 
 
-[Param2: How long the animation will take]
+[Param2: The animation's duration in seconds.]
 
 ### Selection box methods
 
