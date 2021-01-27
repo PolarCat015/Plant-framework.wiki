@@ -7,16 +7,9 @@ _Methods are not case sensitive._
 
 ### Selection box methods
 
+![](https://imgur.com/a/FaCbSyG)
+
 ### Parameters:
-
-
-
-
-![](https://ibb.co/Pz2mbcH)
-
-
-
-
 
 ```lua
 PlantFrameWork.Selectionbox("FadeIn", 3.5)
