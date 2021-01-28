@@ -2,7 +2,7 @@
 
 ## SelectionBox:
 
-_Methods are not case sensitive <strings>._
+_Methods are not case sensitive < strings >._
 
 ```
 Example: PlantFramework.SelectionBox("fAdEiN", 1)
