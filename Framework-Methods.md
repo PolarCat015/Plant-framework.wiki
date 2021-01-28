@@ -4,6 +4,10 @@
 
 _Methods are not case sensitive <strings>._
 
+```
+Example: PlantFramework.SelectionBox("fAdEiN", 1)
+```
+
 ### Parameters
 
 ∎ Fade (In-Out)   < string >,< float >
@@ -70,3 +74,13 @@ PlantFramework.WaterEffects("stop",3)
 PlantFramework.Camera("NewPosition")
 PlantFramework.Camera("PlayerCamera")
 ```
+
+## Plant system
+
+### Plant Methods
+
+### Parameters
+
+-----
+
+PlantFramework.PlantSystem("GrowPlant")
