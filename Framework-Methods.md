@@ -5,7 +5,8 @@
 _Methods are not case sensitive < strings >._
 
 ```lua
-Example: PlantFramework.SelectionBox("fAdEiN", 1)
+--Example:
+PlantFramework.SelectionBox("fAdEiN", 1)
 ```
 
 ### Parameters
